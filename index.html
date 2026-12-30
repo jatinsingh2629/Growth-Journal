@@ -78,6 +78,80 @@ body{background:var(--cream);color:var(--ink)}.brand{font-family:Inter,system-ui
 @media(max-width:540px){.book-hint{bottom:3px;font-size:9px;padding:6px 10px}}
 @media(prefers-reduced-motion:reduce){.book-cover,.page-turn{transition:none!important}}
 
+/* Creative Everday backdrop: focused, optimistic, and growth-led */
+:root{
+ --cream:#f3f6ff;
+ --paper:#fbfcff;
+ --sage:#e5ebff;
+ --mist:#eef5d9;
+ --line:#dfe5f2;
+}
+body{
+ background:
+   radial-gradient(ellipse at 8% 8%,rgba(65,105,225,.15),transparent 31%),
+   radial-gradient(ellipse at 92% 26%,rgba(200,241,105,.19),transparent 27%),
+   radial-gradient(ellipse at 14% 76%,rgba(255,120,90,.09),transparent 24%),
+   linear-gradient(145deg,#f7f8ff 0%,#edf2ff 48%,#f5f8ec 100%);
+ background-attachment:fixed;
+}
+.nav{
+ background:rgba(247,249,255,.82);
+ border-bottom-color:#dce3f3;
+}
+.hero{
+ position:relative;
+}
+.hero:before{
+ content:"";
+ position:absolute;
+ z-index:-1;
+ inset:22px -5vw 8px;
+ border-radius:34px;
+ background:
+   radial-gradient(circle at 78% 18%,rgba(200,241,105,.25),transparent 26%),
+   linear-gradient(115deg,rgba(255,255,255,.28),rgba(225,233,255,.42));
+ pointer-events:none;
+}
+.section.white{
+ background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(239,243,255,.92));
+}
+.section:not(.white){
+ background:linear-gradient(135deg,rgba(228,235,255,.72),rgba(245,248,236,.56));
+}
+.feature{
+ background:linear-gradient(145deg,#ffffff,#edf1ff);
+ border-color:#e0e6f4;
+}
+.feature:nth-child(2){background:linear-gradient(145deg,#f4f6ff,#e8edff)}
+.feature:nth-child(3){background:linear-gradient(145deg,#f8fbeF,#edf5d9)}
+.inside-art{
+ background:
+   radial-gradient(circle at 18% 18%,rgba(200,241,105,.35),transparent 35%),
+   linear-gradient(145deg,#e7edff,#dce5ff);
+}
+.plans .plan{
+ background:linear-gradient(145deg,#fff,#edf1ff);
+ border-color:#e0e6f4;
+}
+.plans .plan:nth-child(3n+2){background:linear-gradient(145deg,#f7f8ff,#e8edff)}
+.plans .plan:nth-child(3n){background:linear-gradient(145deg,#fbfdf4,#edf5d9)}
+.order{
+ background:
+   radial-gradient(circle at 8% 85%,rgba(255,120,90,.13),transparent 25%),
+   radial-gradient(circle at 90% 12%,rgba(65,105,225,.17),transparent 30%),
+   linear-gradient(125deg,#e7edff,#f4f7ff 55%,#edf5d9);
+}
+.orderbox{
+ background:linear-gradient(135deg,rgba(255,255,255,.98),rgba(247,249,255,.97));
+ border-color:#e3e9f5;
+}
+.faq details{border-bottom-color:#dfe5f2}
+.summary{background:linear-gradient(120deg,#edf1ff,#f3f7e8)}
+.dialog{box-shadow:0 24px 80px rgba(16,26,44,.22)}
+@media(max-width:800px){
+ .hero:before{inset:10px -10px 0;border-radius:22px}
+}
+
 </style>
 </head>
 <body>
