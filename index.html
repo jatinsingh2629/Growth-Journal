@@ -189,6 +189,102 @@ body{
 input,select{background:#f7f8f5;border-color:#cbd3e0}
 @media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
 
+/* Everday dark botanical theme — deep charcoal, forest green and fresh lime */
+:root{
+ --cream:#101713;
+ --paper:#18231c;
+ --sage:#24372a;
+ --mist:#293d2b;
+ --line:#34483a;
+ --ink:#edf3e9;
+ --muted:#aab9aa;
+ --forest:#0b1710;
+ --deep:#14251a;
+ --gold:#b8e879;
+ --blue:#9dcc68;
+ --lime:#c8f169;
+}
+body{
+ color:var(--ink);
+ background:
+   radial-gradient(ellipse at 12% 4%,rgba(112,160,76,.23),transparent 34%),
+   radial-gradient(ellipse at 88% 24%,rgba(53,111,67,.24),transparent 31%),
+   radial-gradient(ellipse at 50% 100%,rgba(139,176,82,.10),transparent 38%),
+   linear-gradient(145deg,#0b100d 0%,#111b14 48%,#17251a 100%);
+ background-attachment:fixed;
+}
+.nav{background:rgba(13,22,16,.88);border-bottom-color:#2b3d30}
+.brand{color:#f0f5e9}.brand span{color:var(--lime)}
+.navlinks{color:#b7c5b7}.navlinks a:hover{color:var(--lime)}
+.hero{color:var(--ink)}
+.hero:before{
+ background:
+  radial-gradient(circle at 78% 18%,rgba(200,241,105,.10),transparent 28%),
+  linear-gradient(115deg,rgba(27,46,32,.48),rgba(16,29,20,.28));
+ border:1px solid rgba(177,213,143,.08);
+}
+.hero h1,.section h2,.feature h3,.plan h3,.inside-item strong,.price{color:#edf4e9}
+.hero p,.lead,.feature p,.plan p,.inside-item span,.note{color:#aab9aa}
+.eyebrow,.num,.plan small{color:#b8e879}
+.stage:before{background:radial-gradient(circle,#263c2b 0 48%,#1b2c20 49% 70%,transparent 71%)}
+.orbit{border-color:#a4cf7333}.orbit.two{border-color:#e0a17b35}
+.float-chip{background:#1c2b20;border-color:#3b5140;color:#b8c7b8;box-shadow:0 12px 30px #0005}
+.float-chip strong{color:#eff6e9}
+.chip-c{background:#c8f169;border-color:#c8f169;color:#142016}
+.chip-c strong{color:#142016}
+.section.white{background:linear-gradient(145deg,rgba(20,31,23,.97),rgba(25,39,29,.97))}
+.section:not(.white){background:linear-gradient(135deg,rgba(16,27,19,.94),rgba(27,43,30,.94))}
+.feature,.plans .plan{
+ background:linear-gradient(145deg,#1d2b21,#17231b);
+ border-color:#34483a;
+}
+.feature:nth-child(2),.plans .plan:nth-child(3n+2){background:linear-gradient(145deg,#1d2c22,#203326)}
+.feature:nth-child(3),.plans .plan:nth-child(3n){background:linear-gradient(145deg,#202e21,#263827)}
+.feature:after{background:#b8e87920}
+.inside-art{
+ background:radial-gradient(circle at 18% 18%,rgba(200,241,105,.16),transparent 35%),
+ linear-gradient(145deg,#263d2b,#1a2b20);
+ border:1px solid #3b5140;
+}
+.spread{background:#f1f0e6;color:#263126}
+.tick{background:#c8f169;color:#142016}
+.quote{background:radial-gradient(circle at 85% 10%,#7da94a3d,transparent 30%),linear-gradient(120deg,#07100a,#14281a)}
+.quote span{color:#c8f169}
+.order{
+ background:
+  radial-gradient(circle at 8% 85%,rgba(255,120,90,.10),transparent 25%),
+  radial-gradient(circle at 90% 12%,rgba(184,232,121,.17),transparent 30%),
+  linear-gradient(125deg,#182a1d,#101b14 58%,#243522);
+}
+.orderbox{background:linear-gradient(135deg,#1e2d22,#19271d);border-color:#3b5140;box-shadow:0 22px 55px #0005}
+.orderbox h2{color:#edf4e9!important}
+.orderbox p{color:#b5c3b4}
+.price{color:#eff6e9}
+.price small{color:#aab9aa}
+.faq details{border-bottom-color:#34483a}
+.faq summary{color:#e8f1e4}
+.faq p{color:#aab9aa}
+.footer{color:#91a293}
+.footer .brand{color:#edf4e9}
+.dialog{background:#19271d;color:#edf4e9;box-shadow:0 24px 80px #0009}
+.dialog h2,.success h3{color:#edf4e9}
+.dialog p,label{color:#b4c2b4}
+input,select{background:#101a13;border-color:#3b5140;color:#edf4e9}
+input::placeholder{color:#7f9181}
+.summary{background:#243628;color:#eaf2e6}
+.summary .total{border-top-color:#455b47;color:#c8f169}
+.demo{background:#40351e;color:#f0dca6}
+.close{color:#c2d0c1}
+.btn{background:#a8d96b;border-color:#a8d96b;color:#102014;box-shadow:0 9px 22px #a8d96b24}
+.btn:hover{background:#c8f169;border-color:#c8f169;color:#102014}
+.btn.outline{background:transparent;color:#dcebd6;border-color:#607b5c}
+.btn.outline:hover{background:#293d2b;border-color:#a8d96b;color:#c8f169}
+.book-hint{background:#1d2b21df;border-color:#526b4d;color:#d5e4d0}
+.book.is-open .book-hint{background:#c8f169;border-color:#c8f169;color:#142016}
+@media(max-width:800px){
+ .hero:before{background:linear-gradient(115deg,rgba(27,46,32,.45),rgba(16,29,20,.28))}
+}
+
 </style>
 </head>
 <body>
